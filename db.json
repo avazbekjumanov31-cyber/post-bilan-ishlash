@@ -1,0 +1,25 @@
+{
+  "name": [
+    {
+      "id": "1",
+      "name": "Ali"
+    },
+    {
+      "name": "avazbek",
+      "id": "FwAe38gn70Y"
+    },
+    {
+      "name": "nurbek",
+      "id": "sNmqAsW5Ano"
+    },
+    {
+      "name": "fdfdf",
+      "id": "lOTXKSsj2bw"
+    },
+    {
+      "name": "kjhjh",
+      "id": "N33AcEJALcM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
